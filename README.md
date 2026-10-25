@@ -35,7 +35,6 @@ Laravel API + Vue 3 SPA: подключение карточки организ�
 
 |                 |                                                 |
 | --------------- | ------------------------------------------------|
-| Живой прототип  | `https://xomya4ok.info.gf`                      |
 | Git-репозиторий | `https://github.com/xomya40k/yandex-parser-app` |
 | Логин (сид)     | `test@example.com` / `password`                 |
 
