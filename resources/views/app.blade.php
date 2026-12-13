@@ -7,6 +7,7 @@
         <meta name="description" content="Сервис сбора отзывов с Яндекс Карт: подключите карточку организации, загрузите отзывы и смотрите рейтинг в одном кабинете.">
 
         <title>{{ config('app.name', 'Laravel') }}</title>
+        <link rel="sitemap" type="application/xml" title="Sitemap" href="{{ url('/sitemap.xml') }}">
         @include('partials.favicon')
 
         @vite(['resources/css/app.css', 'resources/js/app.ts'])
